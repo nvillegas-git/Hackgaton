@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "name": "Zonas de Seguridad Tsunami Antofagasta",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Zona Segura Sector Central (Simulada)",
+        "elevacion_mts": 35,
+        "instruccion": "Ascender hacia el Cerro El Ancla o zona de la Universidad."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+        
+          [
+            [-70.410, -23.645], 
+            [-70.400, -23.640], 
+            [-70.405, -23.635], 
+            [-70.415, -23.640], 
+            [-70.410, -23.645]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Punto de Encuentro Playa Paraíso",
+        "elevacion_mts": 50,
+        "instruccion": "Refugio temporal en la explanada superior."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-70.405, -23.660]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <!-- Meta tag de Viewport: esencial para la responsividad en móviles (PWA) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Alerta Costera PWA</title>
+
+    <!-- Enlace al Manifest de la PWA -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Configuración para el tema (barras de título del navegador) -->
+    <meta name="theme-color" content="#1C3F71" />
+    
+    <!-- Íconos y configuración PWA (opcional, ya cubierto por manifest, pero buena práctica) -->
+    <link rel="apple-touch-icon" href="https://www.parkstacoma.gov/wp-content/uploads/2023/07/tsunami-alert-1024x576.png" />
+</head>
+<body>
+    <!-- 
+        El div con id="root" es el punto de montaje. 
+        Aquí es donde Vite y React inyectarán toda la interfaz de usuario.
+    -->
+    <div id="root"></div>
+
+    <!-- 
+        Script de Entrada (Vite): 
+        Vite automáticamente usa esto para cargar y empaquetar tu código React (App.jsx).
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

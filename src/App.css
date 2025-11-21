@@ -1,0 +1,119 @@
+/*
+ * -------------------------------------------
+ * ESTILOS GLOBALES
+ * -------------------------------------------
+ */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Gris muy claro para el fondo */
+    color: #333; /* Texto principal oscuro */
+}
+
+/* * -------------------------------------------
+ * ESTILOS DE ESTRUCTURA Y COMPONENTES
+ * -------------------------------------------
+ */
+
+/* Estilo del Encabezado (Header) */
+.app-header {
+    background-color: #1C3F71; /* Azul Institucional/Marino */
+    color: white;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.app-header p {
+    margin-top: 5px;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* Estilo de la Tarjeta (Card) */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto; /* Centrar y margen vertical */
+    max-width: 600px; /* Limitar el ancho para dispositivos grandes */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #1C3F71; /* Barra lateral para énfasis */
+}
+
+.card h2 {
+    color: #1C3F71;
+    border-bottom: 2px solid #f0f2f5;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/*
+ * -------------------------------------------
+ * ESTILOS ESPECÍFICOS
+ * -------------------------------------------
+ */
+
+/* Checklist Items */
+.checklist-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 5px 0;
+}
+
+.checklist-item input[type="checkbox"] {
+    /* Estilo del checkbox */
+    transform: scale(1.3);
+    margin-right: 15px;
+    accent-color: #2ECC71; /* Color verde para el check */
+}
+
+.checklist-item label {
+    font-size: 1em;
+    cursor: pointer;
+    flex-grow: 1; /* Permite que el texto ocupe el espacio restante */
+}
+
+/* Marcar como completado */
+.checklist-item input:checked + label {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Números de Emergencia */
+.emergency-number {
+    display: block;
+    font-size: 1.1em;
+    color: #E74C3C; /* Rojo de emergencia */
+    font-weight: bold;
+    margin: 10px 0;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.emergency-number:hover {
+    color: #C0392B;
+}
+
+/* Contenedor del Mapa */
+.map-container {
+    margin-top: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden; /* Asegura que Leaflet no sobresalga */
+}
+
+/* * Ajuste necesario para que Leaflet tome la altura 
+ * (el estilo inline de 300px es importante en React)
+ */
+.leaflet-container {
+    width: 100%;
+    height: 100%; 
+}

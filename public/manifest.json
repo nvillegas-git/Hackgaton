@@ -1,0 +1,13 @@
+{
+    "name": "Alerta Costera",
+    "short_name": "Alerta",
+    "description": "Checklist de emergencia y mapa de zonas seguras offline para zonas costeras.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#1C3F71",
+    "icons": [
+        {"src": "https://www.parkstacoma.gov/wp-content/uploads/2023/07/tsunami-alert-1024x576.png", "sizes": "192x192"},
+        {"src": "/icon-512x512.png", "sizes": "512x512", "type": "image/png"}
+    ]
+}
